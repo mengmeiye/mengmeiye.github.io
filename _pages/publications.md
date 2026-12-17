@@ -9,11 +9,17 @@ nav: true
 
 [[Google Scholar]](https://scholar.google.com/citations?user=ZfFRiz0AAAAJ&hl){:target="_blank"}
 
-[P32] (Talk) <b><u>Mengmei Ye</u></b>, Chen Wang, A Shared KV Cache for vLLM: Reuse, Failover, and Elastic Scaling, KubeCon Cloud Native AI + Inference Day, November, 2026. 
+[P35] Rishabh Ravi, Tony Hong, Chen Wang, Yue Zhu, <b><u>Mengmei Ye</u></b>, Hubertus Franke, Fan Lai, Josep Torrellas, Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue, arXiv preprint arXiv:2611.26435, November 2026. 
 
-[P31] (Poster) <b><u>Mengmei Ye</u></b>, Bongwoo Bak, Maroon Ayoub, Where the Blocks Live: Tier-Aware KV-Cache Routing for vLLM at Scale, PyTorch Conference, October 2026. 
+[P34] Shashwat Jaiswal, Chloe Alverti, <b><u>Mengmei Ye</u></b>, Chen Wang, Hubertus Franke, Fan Lai, Tianyin Xu, Josep Torrellas, TripleKV: Predict, Prefetch, Protect--KV Cache Management for AI Agents, arXiv preprint arXiv:2611.25112, November 2026. 
 
-[P30] (Poster) <b><u>Mengmei Ye</u></b>, Chen Wang, Offloading KV Cache to Secondary Memory: A Three-Tier Hierarchy Emulator using vLLM, PyTorch Conference, October 2026. 
+[P33] (Talk) <b><u>Mengmei Ye</u></b>, Chen Wang, A Shared KV Cache for vLLM: Reuse, Failover, and Elastic Scaling, KubeCon Cloud Native AI + Inference Day, November 2026. 
+
+[P32] (Poster) <b><u>Mengmei Ye</u></b>, Bongwoo Bak, Maroon Ayoub, Where the Blocks Live: Tier-Aware KV-Cache Routing for vLLM at Scale, PyTorch Conference, October 2026. 
+
+[P31] (Poster) <b><u>Mengmei Ye</u></b>, Chen Wang, Offloading KV Cache to Secondary Memory: A Three-Tier Hierarchy Emulator using vLLM, PyTorch Conference, October 2026. 
+
+[P30] (Talk) <b><u>Mengmei Ye</u></b>, Apoorve Mohan, Marcio Augusto De Lima E Silva, Hubertus Franke, Confidentiality in the Era of Generative and Agentic AI, Open Confidential Computing Conference (OC3), March 2026. 
 
 [P29]. (Blog Post) <b><u>Mengmei Ye</u></b>, Claudio Carvalho, Niteesh Dubey, Ariel Adam, Pradipta Banerjee, Jens Freimann, Emanuele Giuseppe Esposito. "The power of confidential containers on Red Hat OpenShift with NVIDIA GPUs." Red Hat, October 2025.
 [[Details]](https://www.redhat.com/en/blog/power-confidential-containers-red-hat-openshift-nvidia-gpus){:target="_blank"}
