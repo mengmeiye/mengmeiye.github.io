@@ -16,7 +16,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 - Guest Editor, IEEE Transactions on Circuits and Systems I (TCAS-I) Special Issue on Emerging Hardware Security and Trust Technologies, 2024.
 - IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
     - Tutorial Co-Chair, 2027. 
-    - Ph.D. Competition Co-Chair, 2023 - 2025. 
+    - Ph.D. Competition Co-Chair, 2023 - 2025.
     - TPC, 2023 - 2027. 
     - Session Chair, 2022 & 2023.
 - Design Automation Conference (DAC)
@@ -26,7 +26,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 - Workshop for Women in Hardware and Systems Security (WISE)
     - General Co-Chair, 2024. 
     - Industry Liaison, 2022.
-- TPC, IEEE Cloud, 2025.
+- TPC, IEEE Cloud, 2025 – 2026.
 - TPC, International Workshop on Containers and New Orchestration Paradigms for Isolated Environments in HPC (CANOPIE-HPC) co-located with International Conference for High Performance Computing, Networking, Storage, and Analysis (SC), 2024 - 2026. 
 - Poster Reviewer, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC), 2026. 
 - TPC, Workshop on Artificial Intelligence System with Confidential Computing (AISCC) co-located with Network and Distributed System Security (NDSS) Symposium, 2024.
@@ -39,6 +39,8 @@ Organize your courses by years, topics, or universities, however you like! -->
 - Facilitator and Panelist, Opportunities in Computer Science Breakout Session, Annual Nebraska Conference for Undergraduate Women in Mathematics (NCUWM), 2018. 
 
 <h4><b>Panel</b></h4>
+- Panelist, Rutgers Undergraduate Student Alliance of Computer Scientists (USACS) Research Panel, November 2026.
+- Panelist, Career Panel & Networking for Students from the Rutgers university Business in Technology Society and Undergrad Student Alliance of Computer Science, IBM, April 2026. 
 - Co-Moderator, "How Can We Build Trustworthy Cloud Systems and Run XaaS Securely?" CAD for Assurance, IEEE Council on Electronic Design Automation (CEDA), 2025.
 - Panelist, U.S. National Science Foundation (NSF), 2023. 
 - Chair/Moderator, "Building a Career at IBM: Panel of Under 6 Years at IBM", IBM, March, June & October 2022. 
@@ -46,6 +48,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 - Chair/Moderator, "Student Panel in the Graduate Information Days", Department of Computer Science and Engineering in the University of Nebraska – Lincoln, November 2017 & March 2018. 
 
 <h4><b>Judge/Mentor</b></h4>
+- Judge, Ph.D. Competition, IEEE International Symposium on Hardware Oriented Security and Trust (HOST), 2027. 
 - Judge, ECE (Electrical & Computer Engineering) Capstone Expo, Rutgers University, April 2023.
 - Judge, Westchester Science & Engineering Fair (WESEF) - Research event for high school students to showcase their research projects, March 2022 & 2023. 
 - Mentor, Cornell Animal Health Hackathon, February 2022. 
