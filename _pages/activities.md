@@ -40,7 +40,7 @@ Organize your courses by years, topics, or universities, however you like! -->
 
 <h4><b>Panel</b></h4>
 - Panelist, Rutgers Undergraduate Student Alliance of Computer Scientists (USACS) Research Panel, November 2026.
-- Panelist, Career Panel & Networking for Students from the Rutgers university Business in Technology Society and Undergrad Student Alliance of Computer Science, IBM, April 2026. 
+- Panelist, Career Panel & Networking for Students from the Rutgers University Business in Technology Society and Undergrad Student Alliance of Computer Science, IBM, April 2026. 
 - Co-Moderator, "How Can We Build Trustworthy Cloud Systems and Run XaaS Securely?" CAD for Assurance, IEEE Council on Electronic Design Automation (CEDA), 2025.
 - Panelist, U.S. National Science Foundation (NSF), 2023. 
 - Chair/Moderator, "Building a Career at IBM: Panel of Under 6 Years at IBM", IBM, March, June & October 2022. 
