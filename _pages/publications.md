@@ -11,9 +11,9 @@ nav: true
 
 [P32] (Talk) <b><u>Mengmei Ye</u></b>, Chen Wang, A Shared KV Cache for vLLM: Reuse, Failover, and Elastic Scaling, KubeCon Cloud Native AI + Inference Day, November, 2026. 
 
-[P31] (Talk) <b><u>Mengmei Ye</u></b>, Bongwoo Bak, Maroon Ayoub, Where the Blocks Live: Tier-Aware KV-Cache Routing for vLLM at Scale, PyTorch Conference, October 2026. 
+[P31] (Poster) <b><u>Mengmei Ye</u></b>, Bongwoo Bak, Maroon Ayoub, Where the Blocks Live: Tier-Aware KV-Cache Routing for vLLM at Scale, PyTorch Conference, October 2026. 
 
-[P30] (Talk) <b><u>Mengmei Ye</u></b>, Chen Wang, Offloading KV Cache to Secondary Memory: A Three-Tier Hierarchy Emulator using vLLM, PyTorch Conference, October 2026. 
+[P30] (Poster) <b><u>Mengmei Ye</u></b>, Chen Wang, Offloading KV Cache to Secondary Memory: A Three-Tier Hierarchy Emulator using vLLM, PyTorch Conference, October 2026. 
 
 [P29]. (Blog Post) <b><u>Mengmei Ye</u></b>, Claudio Carvalho, Niteesh Dubey, Ariel Adam, Pradipta Banerjee, Jens Freimann, Emanuele Giuseppe Esposito. "The power of confidential containers on Red Hat OpenShift with NVIDIA GPUs." Red Hat, October 2025.
 [[Details]](https://www.redhat.com/en/blog/power-confidential-containers-red-hat-openshift-nvidia-gpus){:target="_blank"}
